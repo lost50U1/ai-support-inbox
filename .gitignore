@@ -1,0 +1,66 @@
+# ---------- Secrets and environment ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Python bytecode and caches ----------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.hypothesis/
+
+# ---------- Packaging and build output ----------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---------- Testing and coverage ----------
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# ---------- Local databases ----------
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------- Logs and temp files ----------
+*.log
+logs/
+tmp/
+*.tmp
+
+# ---------- Uploads and generated files (if you add any) ----------
+uploads/
+media/
+
+# ---------- Editors and IDEs ----------
+.vscode/
+!.vscode/settings.json.example
+.idea/
+*.swp
+*.swo
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Jupyter (if you experiment) ----------
+.ipynb_checkpoints/
