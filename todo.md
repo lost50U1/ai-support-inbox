@@ -382,9 +382,9 @@ README.md
 
 ## Phase 1: Database and basic CRUD (1-2 days)
 
-- [ ] Start PostgreSQL with Docker Compose
-- [ ] Models: `Workspace`, `User`, `Conversation`, `Message`, `Draft`
-- [ ] Every table except `Workspace` has a `workspace_id` column
+- [x] Start PostgreSQL with Docker Compose
+- [x] Models: `Workspace`, `User`, `Conversation`, `Message`, `Draft`
+- [x] Every table except `Workspace` has a `workspace_id` column
 - [ ] Set up Alembic and create the first migration
 - [ ] Draft statuses: `pending`, `approved`, `rejected`, `sent`
 - [ ] Write Pydantic schemas (separate Create / Read schemas)
