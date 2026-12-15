@@ -7,10 +7,11 @@ if typing.TYPE_CHECKING:
 
 from datetime import UTC, datetime
 
-from sqlalchemy import DateTime, ForeignKey, Integer, String, Text
+from sqlalchemy import DateTime, Enum, ForeignKey, Integer, String, Text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db import Base
+from app.enums import DraftStatus
 
 
 class Draft(Base):
@@ -24,7 +25,9 @@ class Draft(Base):
         Integer, ForeignKey("conversations.id"), index=True
     )
     content: Mapped[str] = mapped_column(Text, nullable=False)
-    status: Mapped[str] = mapped_column(String(50), default="pending")
+    status: Mapped[DraftStatus] = mapped_column(
+        Enum(DraftStatus, native_enum=False), default=DraftStatus.PENDING
+    )
     model_name: Mapped[str | None] = mapped_column(String(100), nullable=True)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), default=lambda: datetime.now(UTC)

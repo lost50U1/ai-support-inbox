@@ -385,7 +385,7 @@ README.md
 - [x] Start PostgreSQL with Docker Compose
 - [x] Models: `Workspace`, `User`, `Conversation`, `Message`, `Draft`
 - [x] Every table except `Workspace` has a `workspace_id` column
-- [ ] Set up Alembic and create the first migration
+- [x] Set up Alembic and create the first migration
 - [ ] Draft statuses: `pending`, `approved`, `rejected`, `sent`
 - [ ] Write Pydantic schemas (separate Create / Read schemas)
 - [ ] `GET /conversations`, `GET /conversations/{id}` (with messages)
