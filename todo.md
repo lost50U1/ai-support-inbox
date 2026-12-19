@@ -386,8 +386,8 @@ README.md
 - [x] Models: `Workspace`, `User`, `Conversation`, `Message`, `Draft`
 - [x] Every table except `Workspace` has a `workspace_id` column
 - [x] Set up Alembic and create the first migration
-- [ ] Draft statuses: `pending`, `approved`, `rejected`, `sent`
-- [ ] Write Pydantic schemas (separate Create / Read schemas)
+- [x] Draft statuses: `pending`, `approved`, `rejected`, `sent`
+- [x] Write Pydantic schemas (separate Create / Read schemas)
 - [ ] `GET /conversations`, `GET /conversations/{id}` (with messages)
 - [ ] Use dependency injection for the DB session (`Depends`)
 
